@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survey-hub-8f2a"
+version = "1.0.0"
+description = "A localized platform for launching surveys and analyzing data."
+authors = [
+    { name = "Zachary" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "asgiref==3.8.1",
+    "Django==5.2.3",
+    "sqlparse==0.5.3",
+]
+
+[project.scripts]
+survey-start = "survey_manager:main"
+
+[tool.setuptools]
+packages = ["mysite", "polls"]
